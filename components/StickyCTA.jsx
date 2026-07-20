@@ -1,0 +1,1 @@
+export default function StickyCTA(){return <div className="sticky-cta"><a className="btn blue" href="https://wa.me/971565053048">WhatsApp</a><a className="btn primary" href="/contact#quote">Request Quote</a></div>}

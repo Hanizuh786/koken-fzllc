@@ -1,0 +1,4 @@
+import Footer from '../../components/Footer';
+import { imageForPage, site } from '../../lib/data';
+export const metadata={title:'About Koken International FZ LLC',description:'About Koken International FZ LLC, quality, innovation, sustainability and customer-focused heat-not-burn technology.'};
+export default function Page(){return <main className="section"><div className="shell"><p className="eyebrow">About Us</p><h1>{site.name}</h1><p className="muted" style={{maxWidth:850,lineHeight:1.8}}>Koken International FZ LLC is presented through the supplied profile as a heat-not-burn technology company focused on quality, innovation, sustainability and customer-centric support.</p><div className="gallery-grid" style={{marginTop:26}}>{[2,3,23].map(p=><div className="gallery-img" key={p}><img src={imageForPage(p)} alt={`Koken profile page ${p}`}/></div>)}</div></div><Footer/></main>}
