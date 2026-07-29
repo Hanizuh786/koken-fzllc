@@ -5,35 +5,41 @@ export default function Hero() {
     <section className="hero">
       <div className="shell hero-grid">
         <div>
-          <p className="eyebrow">Premium heat not burn experience</p>
-          <h1>
-            Elevate Your
+         <p className="eyebrow">PREMIUM HEAT-NOT-BURN EXPERIENCE</p>
+        <h1>
+           Elevate
             <br />
-            Senses
-          </h1>
-          <p className="lead">
-            KOKEN brings innovation, quality and style together with FIVE SENSES
-            tobacco sticks, herbal sticks, device enquiries and custom branding
-            solutions.
-          </p>
-          <div className="hero-stats">
-            <div className="stat">
-              <div className="stat-icon">♢</div>
-              <span>Premium Quality</span>
-            </div>
-            <div className="stat">
-              <div className="stat-icon">♕</div>
-              <span>FIVE SENSES Range</span>
-            </div>
-            <div className="stat">
-              <div className="stat-icon">▣</div>
-              <span>Custom Branding</span>
-            </div>
-            <div className="stat">
-              <div className="stat-icon">◎</div>
-              <span>Hnb Production License Holder</span>
-            </div>
-          </div>
+             Your
+               <br />
+                Senses</h1>
+         <p className="lead">
+          KOKEN brings innovation, quality and style together
+           with FIVE SENSES tobacco sticks, herbal sticks,
+            HNB devices and custom branding solutions.
+            </p>
+         <div className="hero-stats">
+
+  <div className="stat">
+    <div className="stat-icon">◎</div>
+    <span>OEM Manufacturing</span>
+  </div>
+
+  <div className="stat">
+    <div className="stat-icon">◈</div>
+    <span>Private Label</span>
+  </div>
+
+  <div className="stat">
+    <div className="stat-icon">◉</div>
+    <span>Global Distribution</span>
+  </div>
+
+  <div className="stat">
+    <div className="stat-icon">◊</div>
+    <span>Premium HNB Products</span>
+  </div>
+
+</div>
           <div style={{ display: "flex", gap: 16, flexWrap: "wrap" }}>
             <Link className="btn primary" href="/tobacco-sticks">
               Explore Flavours
